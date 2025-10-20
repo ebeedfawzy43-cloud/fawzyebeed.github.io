@@ -1,0 +1,152 @@
+/* ====== Global ====== */
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(-45deg, #0f1724, #1b2845, #002b5c, #0a1a2f);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  text-align: center;
+}
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  background: rgba(0,0,0,0.6);
+  padding: 10px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+}
+.navbar a {
+  color: #00d4ff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.navbar a:hover { color: #fff; }
+
+/* ====== Hero Section ====== */
+.hero {
+  padding-top: 100px;
+}
+.hero h1 {
+  font-size: 40px;
+  color: #00d4ff;
+  text-shadow: 0 0 15px #00d4ff;
+}
+.hero p {
+  font-size: 22px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+.my-photo {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #00d4ff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.my-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 45px #00d4ff;
+}
+
+/* ====== Sections ====== */
+section {
+  padding: 60px 20px;
+}
+h2 {
+  color: #00d4ff;
+  font-size: 28px;
+  text-shadow: 0 0 10px #00d4ff;
+}
+
+/* ====== Projects ====== */
+.project-card {
+  background: rgba(255,255,255,0.1);
+  margin: 15px auto;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.project-card:hover {
+  background: #00d4ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* ===== Scroll Animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Back to Top Button ===== */
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #00d4ff;
+  color: #000;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+  transition: 0.4s;
+  box-shadow: 0 0 15px #00d4ff;
+}
+#backToTop:hover {
+  transform: scale(1.15);
+}
+
+/* ===== Responsive for Mobile ===== */
+@media (max-width: 768px) {
+  body { padding: 0 10px; text-align: center; }
+
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+  }
+  .navbar a {
+    display: block;
+    padding: 8px 0;
+    font-size: 16px;
+  }
+
+  .hero { padding-top: 80px; }
+  .hero h1 { font-size: 26px; }
+  .hero p { font-size: 18px; margin-bottom: 15px; }
+  .my-photo { width: 200px; border-radius: 12px; }
+
+  section { padding: 40px 10px; }
+  h2 { font-size: 22px; }
+
+  .project-card {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  footer { font-size: 13px; }
+}
